@@ -12,6 +12,7 @@ FAILURES=0
 OS_FAMILY="unknown"
 OS_DETAIL="unknown"
 PKG_MANAGER="none"
+APT_UPDATED=0
 
 info() { printf '\n[INFO] %s\n' "$1"; }
 ok()   { printf '[OK]   %s\n' "$1"; }
@@ -129,7 +130,10 @@ install_package() {
   info "Installing $label..."
   case "$PKG_MANAGER" in
     apt)
-      sudo apt-get update -y
+      if [[ "$APT_UPDATED" -eq 0 ]]; then
+        sudo apt-get update -y
+        APT_UPDATED=1
+      fi
       sudo apt-get install -y "$linux_apt_pkg"
       ;;
     dnf)
