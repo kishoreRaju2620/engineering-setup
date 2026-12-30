@@ -82,3 +82,14 @@ Every Track 1 skill is built into or easy to practice directly on this repositor
 - **Missing `python3-venv` or `python3-pip` on Ubuntu/WSL:** Run `sudo apt-get install -y python3-venv python3-pip`.
 - **Microsoft Store Python alias on Windows:** The scripts verify `python3 --version` instead of trusting `command -v python3` alone, and fall back to `python`.
 - **GitHub Pull Request workflow:** Push your feature branch with `git push -u origin <branch>`, open a PR on GitHub against `main`, review your diff, and merge cleanly.
+
+## Expected Output
+
+```text
+[INFO] Starting environment setup
+[OK]   Detected OS: Ubuntu 24.04 LTS (package manager: apt)
+[OK]   Git: git version 2.43.0
+[OK]   Python: Python 3.12.3 (via python3)
+[OK]   Node.js: v22.11.0
+[SUCCESS] Environment setup checks passed.
+```
