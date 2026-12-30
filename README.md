@@ -93,3 +93,10 @@ Every Track 1 skill is built into or easy to practice directly on this repositor
 [OK]   Node.js: v22.11.0
 [SUCCESS] Environment setup checks passed.
 ```
+
+## Pull Request Workflow
+
+1. Create a feature branch: `git checkout -b feat/your-change`
+2. Commit each completed feature separately.
+3. Push your branch: `git push -u origin feat/your-change`
+4. Open a Pull Request into `main` on GitHub and review the diff before merging.
