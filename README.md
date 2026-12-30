@@ -12,7 +12,7 @@ A small, re-runnable set of Bash scripts and a `Makefile` to bootstrap a fresh d
 | macOS (Homebrew) | Full auto-install | `brew` |
 | Windows (Git Bash) | Check + `winget` where available | `winget` |
 
-> **Tip for Windows users:** Run this repo inside **WSL (Ubuntu)** for full Linux and `make` support. Run `make check` first to audit your machine safely.
+> **Tip for Windows users:** Run this repo inside **WSL (Ubuntu)** for full Linux and `make` support. Run `make check` first to audit your machine safely, and override defaults with `DEV_DIR`, `GIT_USER_NAME`, or `GIT_USER_EMAIL` when needed.
 
 ## Project Structure
 
